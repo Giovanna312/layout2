@@ -1,0 +1,14 @@
+<main class="flex flex-col min-h-screen bg-slate-50 text-slate-900">
+    <header class="md-10 text-center md:text-left sm:text-right">
+        <h2 class="text-3xl font-extrabold text-slate-900">Aura app legal resenha</h2>
+<p class="mt-3 text-lg text-slate-600">Conheça a Aura, sua nova app de resenhas!</p>
+</header> 
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<article *ngFor="let item of requesicao">
+<div>
+    <span>{{item.tecnologia}}</span>
+</div>
+</article>
+    
+</div>
+</main>
